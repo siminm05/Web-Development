@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: pink;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.left, .right {
+    display: grid;
+    padding: 40px;
+}
+
+.left {
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+}
+.left p{
+    font-size: 10px;
+}
+.right {
+    place-items: center;
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    position: relative;
+    background-color: white;
+    background: linear-gradient(125deg, white 50%, rgb(219, 231, 234) 50%);
+    border: 10px solid rgb(255, 127, 238);
+    box-shadow: 100px 100px 100px rgba(0,0,0,0.5);
+}
+
+.center_circle {
+    background-color: black;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+.hand1 {
+    background-color: red;
+    margin-left: -1.5px;
+    width: 3px;
+    border-radius: 50%;
+    height: 75px;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    position: absolute;
+    animation-name: rotate1;
+    animation-duration: 48s;
+    animation-iteration-count: infinite;
+    /* animation-iteration-count: 1; */
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+
+@keyframes rotate1 {
+    from {transform: rotate(0);}
+    to {transform: rotate(360deg);}
+}
+
+.hand2 {
+    width: 3px;
+    height: 100px;
+    border-radius: 50%;
+    margin-left: -1.5px;
+    background-color:black;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    position: absolute;
+    animation-name: hand2;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    /* animation-iteration-count: 1; */
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+
+@keyframes hand2 {
+    from {transform: rotate(0);}
+    to {transform: rotate(360deg);}
+}
+
+.hand3 {
+    width: 3px;
+    height: 50px;
+    border-radius: 50%;
+    margin-left: -1.5px;
+    background-color:rgb(85, 85, 85);
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    position: absolute;
+    animation-name: hand3;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    /* animation-iteration-count: 1; */
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+
+@keyframes hand3 {
+    from {transform: rotate(0);}
+    to {transform: rotate(360deg);}
+}
+
+.num {
+    background-color: black;
+    position: absolute;
+
+}
+
+.n12 {
+    height: 10px;
+    width: 5px;
+    top: 0px;
+    left: 50%;
+    margin-left: -2.5px;
+}
+
+.n3 {
+    height: 5px;
+    width: 10px;
+    right: 0px;
+    top: 50%;
+    margin-top: -2.5px;
+}
+
+.n6 {
+    height: 10px;
+    width: 5px;
+    bottom: 0px;
+    left: 50%;
+    margin-left: -2.5px;
+}
+
+.n9 {
+    height: 5px;
+    width: 10px;
+    left: 0px;
+    top: 50%;
+    margin-top: -2.5px;
+}   
+
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+        align-content: center;
+    }
+    .left, .right {
+        padding: 20px;
+    }
+}
