@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(45deg, white, rgb(170, 172, 173));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.main-circle {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: rgb(224, 239, 245);
+    filter: blur(3px);
+    animation-name: main-circle;
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+
+@keyframes main-circle {
+    0%, 100% {
+        transform: scale(0.8);
+        box-shadow: 45px 40px 40px -20px grey,
+        inset -60px -45px 60px -20px grey;
+    }
+
+    20% {
+        transform: scale(0.8);
+        box-shadow: 45px 40px 40px -20px grey,
+        inset -60px -45px 60px -20px grey;
+    }
+
+    80% {
+        transform: scale(1.2);
+        box-shadow: 45px 40px 40px -20px grey,
+        inset -60px -45px 60px -20px grey;
+    }
+}
+
+
+.dimple {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    filter: blur(3px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: dimple;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+
+@keyframes dimple {
+    0%, 100% {
+        box-shadow: inset 0px 0px 0px 0px rgb(61, 61, 61);
+        transform: scale(1);
+    }
+
+    20% {
+        box-shadow: inset 40px 10px 14px -15px rgb(61, 61, 61);
+        transform: scale(1);
+    }
+
+    80% {
+        box-shadow: inset 40px 10px 14px -15px rgb(61, 61, 61);
+        transform: scale(2.5);
+    }
+}
+
+.iris {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-image: url("iris2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation-name: iris; 
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out ;
+    animation-iteration-count: infinite;
+}
+
+@keyframes iris {
+    0%, 100% {
+        opacity: 0;
+    }
+    20%{
+        transform: rotate(0deg);
+        opacity: 0;
+        scale: 1;
+    }
+    80% {
+        transform: rotate(1440deg);
+        opacity: 0.5;
+        scale: 2.7;
+    }
+}
+
+.dimple-ring {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 3px solid white;
+    animation: dimple-ring 6s ease-in-out infinite;
+}
+
+@keyframes dimple-ring {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0;
+    }
+    20% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    80% {
+        transform: scale(2.5);
+        opacity: 1;
+    }
+}
+
+.inner-ring {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    border-top-color:white;
+    border-bottom-color: white;
+    pointer-events: none;
+    animation: inner-ring 6s linear infinite;
+}
+
+@keyframes inner-ring {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    20% {
+        transform: rotate(140deg);
+    }
+    40% { transform: rotate(70deg);}
+    60% { transform: rotate(180deg);}
+    80% {transform: rotate(576deg);}
+}
+
+.right-ring {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    border-right-color: white;
+    pointer-events: none;
+    animation: right-ring 6s linear infinite;
+}
+
+@keyframes right-ring {
+    0%, 40% {
+        transform: rotate(35deg);
+        opacity: 0;
+    }
+    44% {
+        transform: rotate(25deg);
+        opacity: 1;
+    }
+    75% {
+        transform: rotate(-45deg);
+        opacity: 1;
+    }
+    85%, 100% {
+        transform: rotate(-55deg);
+        opacity: 0;
+    }
+}
+
+.outer-ring {
+    position: absolute;
+    width: 385px;
+    height: 385px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    border-top-color: white;
+    border-bottom-color: white;
+    pointer-events: none;
+    animation: outer-ring 6s linear infinite;
+}
+
+@keyframes outer-ring {
+    0%,30%, 100% {
+        transform: rotate(0deg);
+        opacity: 0;
+    }
+    34% {
+        transform: rotate(140deg);
+        opacity: 1;
+    }
+    50% {
+        transform: rotate(70deg);
+        opacity: 1;
+    }
+    70% {
+        transform: rotate(170deg);
+        opacity: 1;
+    }
+    80% {
+        transform: rotate(100deg);
+        opacity: 1;
+    }
+}
+
+.dot-circle {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 3px dotted white;
+    pointer-events: none;
+    animation: dot-circle 6s linear infinite;
+}
+
+@keyframes dot-circle {
+    0%, 100% {
+        transform: scale(0.0);
+    }
+    30% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    80% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
