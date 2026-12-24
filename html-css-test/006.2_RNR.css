@@ -1389,3 +1389,219 @@ transform: rotate(-20deg); }
 }
 
 
+.martini {
+  --pink: hotpink;
+  position: absolute;
+  bottom: 105px;   
+  left: 20px;  
+  width: 34px;
+  height: 44px;
+  border: 1px solid transparent; 
+  box-sizing: border-box;
+  transform: rotate(20deg);
+
+  .mg-olive {
+    top: 8%;
+    left: 3%;
+    width: 12px;
+    height: 12px;
+    border: 2.5px solid var(--pink);
+    border-radius: 50%;
+    background-color: rgb(44, 44, 44);
+    border-right-color: rgb(44, 44, 44);
+    rotate: 40deg;
+  }
+
+  .mg-top {
+    top: 20%;
+    left: 36%;
+    width: 16px;
+    height: 2.5px;
+    background-color: var(--pink);
+  }
+
+  .mg-left {
+    top: 30%;
+    left: 16%;
+    width: 2.5px;
+    height: 15px;
+    background-color: var(--pink);
+    transform-origin: top center;
+    transform: rotate(-32deg);
+  }
+
+  .mg-right {
+    top: 23%;
+    right: 10%;
+    width: 2.5px;
+    height: 44%;
+    background-color: var(--pink);
+    transform-origin: top center;
+    transform: rotate(32deg);
+  }
+
+  .mg-stem {
+    bottom: 6%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 15px;
+    border: 2.5px solid;
+    border-color: transparent;
+    border-inline-color: var(--pink);
+    border-radius: 0%;
+  }
+
+  .mg-base {
+    bottom: 2%;
+    left: 25%;
+    width: 56%;
+    height: 6px;
+    border: 2.5px solid;
+    background-color: rgb(44, 44, 44);
+    border-color: var(--pink) ;
+    border-radius: 50%;
+  }
+}
+
+.martini div {
+  position: absolute;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+
+.pink-diamond {
+  --pink: hotpink;
+  position: absolute;
+  bottom: 23%; 
+  left: 56%;   
+  width: 34px;
+  height: 28px;
+  border: 1px solid transparent;
+  /* border-color: red; */
+  box-sizing: border-box;
+  /* transform: rotate(-12deg); */
+
+  .d-top {
+    bottom: 85%;
+    left: 50%;
+    width: 10px;
+    height: 2px;
+    background-color: var(--pink);
+    transform: translate(-50%);
+  }
+
+  .d-mid {
+    bottom: 55%;
+    left: 50%;
+    width: 15px;
+    height: 2px;
+    background-color: var(--pink);
+    transform: translate(-50%);
+  }
+
+  .d-top-l, .d-top-r {
+    bottom: 50%;
+    left: 33%;
+    width: 2px;
+    height: 10px;
+    background-color: var(--pink);
+    transform-origin: top center;
+    transform: rotate(40deg);
+  }
+
+  .d-top-r {
+    left: 60%;
+    transform: rotate(-40deg);
+  }
+
+  .d-bot-l, .d-bot-r {
+    bottom: 9%;
+    left: 50%;
+    width: 2px;
+    height: 18px;
+    background-color: var(--pink);
+    transform-origin: bottom;
+    transform: rotate(-42deg);
+  }
+
+  .d-bot-r {
+    left: 43%;
+    transform: rotate(42deg);
+  }
+
+
+  .d-in-l, .d-in-r {
+    bottom: 65%;
+    left: 57%;
+    width: 2px;
+    height: 4px;
+    background-color: var(--pink);
+    transform-origin: top center;
+    transform: rotate(22deg);
+  }
+
+  .d-in-r {
+    left: 36%;
+    transform: rotate(-22deg);
+  }
+
+  .d-in-bot-l, .d-in-bot-r {
+    bottom: 30%;
+    left: 43%;
+    width: 2px;
+    height: 6px;
+    background-color: var(--pink);
+    transform-origin: bottom;
+    transform: rotate(-10deg);
+  }
+ 
+  .d-in-bot-r {
+    left: 50%;
+    transform: rotate(10deg);
+  }
+}
+
+.pink-diamond div {
+  position: absolute;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+.rock-text {
+  position: absolute;
+  top: 7%;      
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+  font-size: 42px;
+  font-weight: lighter;
+  color: white;
+}
+
+.rock-text span {
+  position: absolute;
+  bottom: -900px; 
+  left: 0;
+  height: 900px;  
+  transform-origin: bottom center;
+  display: inline-block;
+  margin-left: -14px;
+}
+
+.rock-text span:nth-child(1) { transform: rotate(-9.4deg);}
+.rock-text span:nth-child(2) { transform: rotate(-7.5deg);}
+.rock-text span:nth-child(3) { transform: rotate(-5.6deg);}
+.rock-text span:nth-child(4) { transform: rotate(-3.8deg);}
+.rock-text span:nth-child(5) { transform: rotate(-2.4deg);}
+.rock-text span:nth-child(6) { transform: rotate(-1.3deg);}
+.rock-text span:nth-child(7) { transform: rotate(0deg);}
+.rock-text span:nth-child(8) { transform: rotate(2.5deg);}
+.rock-text span:nth-child(9) { transform: rotate(2.6deg);}
+.rock-text span:nth-child(10) { transform: rotate(3.9deg);}
+.rock-text span:nth-child(11) { transform: rotate(5.8deg);}
+.rock-text span:nth-child(12) { transform: rotate(7.7deg);}
+.rock-text span:nth-child(13) { transform: rotate(9.3deg);}
